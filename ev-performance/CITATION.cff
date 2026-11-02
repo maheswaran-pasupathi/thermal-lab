@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Pasupathi"
     given-names: "Maheswaran"
-repository-code: "https://github.com/maheswaran-pasupathi/ev-thermal-lab-mahes"
+repository-code: "https://github.com/maheswaran-pasupathi/thermal-lab"
 url: "https://ev-thermal-lab-mahes.streamlit.app"
 license: Apache-2.0
 version: 0.1.0
