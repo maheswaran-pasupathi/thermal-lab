@@ -20,6 +20,10 @@ of: **published measurement**, **manufacturer specification**, **published
 modelling input**, **public physical constant**, or **original project
 assumption/design choice**.
 
+## Licence
+
+The original code, scripts and documentation in this folder are released under the MIT licence (see [LICENSE](LICENSE)). The MIT licence covers only that original work. Any third-party datasets, figures, vendor files or published values that are redistributed or reproduced here keep their upstream terms. The sources cited in the cases are recorded in [SOURCES.md](SOURCES.md); a citation there records provenance and does not by itself mean the source file is included in this repository.
+
 ## Case 1: Air-cooled 18650 cell, forced cross-flow
 
 A single 18650 cylindrical Li-ion cell, standing in a forced-air duct,
