@@ -4,7 +4,7 @@ Public thermal and vehicle-energy engineering work, from a single component up t
 
 | Folder | Scale | What it holds | Licence |
 |---|---|---|---|
-| [component-benchmarks](component-benchmarks) | One component | STAR-CCM+, Python and OpenModelica benchmark cases built on traceable public data | See folder |
+| [component-benchmarks](component-benchmarks) | One component | STAR-CCM+, Python and OpenModelica benchmark cases built on traceable public data | MIT |
 | [battery-vehicle-systems](battery-vehicle-systems) | Pack and vehicle thermal system | Short notebook studies on battery cooling and vehicle thermal management | MIT |
 | [ev-performance](ev-performance) | Whole vehicle | Python package and Streamlit app for road load, energy and range | Apache 2.0 |
 
